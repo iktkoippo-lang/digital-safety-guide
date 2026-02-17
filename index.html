@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Методичні рекомендації: Безпека цифрового освітнього простору</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .gradient-bg { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .card-hover:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Hero Section -->
+    <header class="gradient-bg text-white py-16 px-6 shadow-lg">
+        <div class="max-w-5xl mx-auto text-center">
+            <div class="inline-block bg-blue-400/30 rounded-full px-4 py-1 mb-4 text-sm font-semibold tracking-wide uppercase">
+                Офіційні рекомендації
+            </div>
+            <h1 class="text-3xl md:text-5xl font-bold mb-6 leading-tight">
+                Безпека цифрового освітнього простору
+            </h1>
+            <p class="text-lg md:text-xl text-blue-100 max-w-3xl mx-auto mb-8">
+                Методичні рекомендації щодо здійснення заходів для створення безпечного, доступного та відповідального цифрового середовища в закладах освіти.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#provisions" class="bg-white text-blue-800 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">Читати зміст</a>
+                <a href="#resources" class="bg-blue-600 border border-blue-400 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">Корисні посилання</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Navigation (Sticky) -->
+    <nav class="sticky top-0 bg-white shadow-md z-50 overflow-x-auto whitespace-nowrap py-3 px-6">
+        <div class="max-w-6xl mx-auto flex gap-6 text-sm font-medium text-gray-600">
+            <a href="#provisions" class="hover:text-blue-600">Загальні положення</a>
+            <a href="#threats" class="hover:text-blue-600">Загрози</a>
+            <a href="#management" class="hover:text-blue-600">Управління</a>
+            <a href="#technical" class="hover:text-blue-600">Технічні заходи</a>
+            <a href="#education" class="hover:text-blue-600">Просвітництво</a>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        
+        <!-- Section 1: Загальні положення -->
+        <section id="provisions" class="mb-20">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6 text-blue-900 border-l-4 border-blue-600 pl-4">1. Загальні положення</h2>
+                    <div class="space-y-4 text-gray-700 leading-relaxed">
+                        <p>Рекомендації розроблені на виконання <strong>Національної стратегії розбудови безпечного освітнього середовища</strong> та Концепції цифрової гігієни дітей.</p>
+                        <p><strong>Мета:</strong> мінімізація ризиків, захист прав учасників освітнього процесу та формування культури безпечної поведінки в Інтернеті.</p>
+                        <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-300 italic text-sm">
+                            Цифровий освітній простір включає: платформи, електронні журнали, хмарні сервіси, офіційні вебресурси та засоби онлайн-комунікації.
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1573163281530-5be9c2948c3e?auto=format&fit=crop&q=80&w=800" alt="" class="rounded-2xl shadow-xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Загрози (Cards) -->
+        <section id="threats" class="mb-20 bg-gray-100 -mx-6 px-6 py-16 rounded-3xl">
+            <div class="max-w-5xl mx-auto text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900">Основні загрози в мережі</h2>
+                <p class="text-gray-600 mt-4">Виклики, на які заклади освіти повинні реагувати оперативно</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm card-hover">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-user-shield text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-red-900">Витік даних</h3>
+                    <p class="text-gray-600 text-sm">Несанкціонований доступ до облікових записів та порушення конфіденційності персональних даних.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm card-hover">
+                    <div class="w-12 h-12 bg-orange-100 text-orange-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-bullhorn text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-orange-900">Кібербулінг</h3>
+                    <p class="text-gray-600 text-sm">Онлайн-цькування, переслідування та психологічне насильство в освітньому середовищі.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm card-hover">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-virus text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-purple-900">Шкідливий контент</h3>
+                    <p class="text-gray-600 text-sm">Поширення маніпулятивного або незаконного контенту, порушення академічної доброчесності.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4 & 5: Management and Technical -->
+        <section id="management" class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20">
+            <div>
+                <h2 class="text-2xl font-bold mb-6 text-blue-900"><i class="fas fa-tasks mr-3"></i>Організаційні заходи</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="bg-blue-600 text-white rounded-full w-6 h-6 flex items-center justify-center shrink-0 mt-1 text-xs">1</span>
+                        <p class="text-gray-700">Визначити відповідальних осіб за цифрову безпеку в закладі.</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="bg-blue-600 text-white rounded-full w-6 h-6 flex items-center justify-center shrink-0 mt-1 text-xs">2</span>
+                        <p class="text-gray-700">Затвердити правила користування цифровими ресурсами.</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="bg-blue-600 text-white rounded-full w-6 h-6 flex items-center justify-center shrink-0 mt-1 text-xs">3</span>
+                        <p class="text-gray-700">Створити робочу групу (адміністрація, психологи, ІТ-фахівці).</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="bg-blue-600 text-white rounded-full w-6 h-6 flex items-center justify-center shrink-0 mt-1 text-xs">4</span>
+                        <p class="text-gray-700">Розробити алгоритми дій при кібербулінгу чи витоку даних.</p>
+                    </li>
+                </ul>
+            </div>
+            <div id="technical" class="bg-blue-900 text-white p-8 rounded-2xl shadow-xl">
+                <h2 class="text-2xl font-bold mb-6"><i class="fas fa-lock mr-3"></i>Технічний захист</h2>
+                <div class="grid grid-cols-1 gap-6">
+                    <div class="flex gap-4 items-center">
+                        <i class="fas fa-key text-blue-300 text-2xl w-10 text-center"></i>
+                        <div>
+                            <p class="font-semibold text-lg">2FA</p>
+                            <p class="text-blue-200 text-sm">Обов'язкова двофакторна автентифікація.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-center">
+                        <i class="fas fa-sync text-blue-300 text-2xl w-10 text-center"></i>
+                        <div>
+                            <p class="font-semibold text-lg">Оновлення</p>
+                            <p class="text-blue-200 text-sm">Регулярне оновлення ПЗ та антивірусних засобів.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-center">
+                        <i class="fas fa-database text-blue-300 text-2xl w-10 text-center"></i>
+                        <div>
+                            <p class="font-semibold text-lg">Бэкапи</p>
+                            <p class="text-blue-200 text-sm">Щоденне резервне копіювання даних закладу.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Calendar of events -->
+        <section id="education" class="mb-20">
+            <h2 class="text-3xl font-bold mb-8 text-center text-blue-900 underline decoration-blue-500 underline-offset-8">Календар цифрової освіти</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="border border-gray-200 p-4 rounded-xl text-center hover:bg-white hover:shadow-md transition">
+                    <span class="block text-blue-600 font-bold text-xl">28 січня</span>
+                    <p class="text-xs text-gray-500 mt-1 uppercase tracking-wider">День захисту даних</p>
+                </div>
+                <div class="border border-gray-200 p-4 rounded-xl text-center hover:bg-white hover:shadow-md transition">
+                    <span class="block text-blue-600 font-bold text-xl">Лют (2-й вівт)</span>
+                    <p class="text-xs text-gray-500 mt-1 uppercase tracking-wider">День безпечного інтернету</p>
+                </div>
+                <div class="border border-gray-200 p-4 rounded-xl text-center hover:bg-white hover:shadow-md transition">
+                    <span class="block text-blue-600 font-bold text-xl">4 травня</span>
+                    <p class="text-xs text-gray-500 mt-1 uppercase tracking-wider">Протидія булінгу</p>
+                </div>
+                <div class="border border-gray-200 p-4 rounded-xl text-center hover:bg-white hover:shadow-md transition">
+                    <span class="block text-blue-600 font-bold text-xl">Жовтень</span>
+                    <p class="text-xs text-gray-500 mt-1 uppercase tracking-wider">Місяць кібербезпеки</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 12: Resources -->
+        <section id="resources" class="mb-10">
+            <h2 class="text-3xl font-bold mb-8 text-blue-900">Корисні джерела та серіали</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Diia.Osvita block -->
+                <div class="space-y-4">
+                    <h3 class="text-xl font-bold text-gray-800 flex items-center gap-2">
+                        <span class="bg-black text-white px-2 py-0.5 rounded">Дія.Освіта</span> Навчальні серіали
+                    </h3>
+                    <div class="grid grid-cols-1 gap-2">
+                        <a href="https://osvita.diia.gov.ua/courses/basic-knowledge-of-cyber-hygiene" target="_blank" class="flex justify-between items-center p-3 bg-white border rounded-lg hover:border-blue-500 transition group">
+                            <span class="text-sm font-medium">Базові знання з кібергігієни</span>
+                            <i class="fas fa-chevron-right text-gray-300 group-hover:text-blue-500"></i>
+                        </a>
+                        <a href="https://osvita.diia.gov.ua/courses/cybernanny" target="_blank" class="flex justify-between items-center p-3 bg-white border rounded-lg hover:border-blue-500 transition group">
+                            <span class="text-sm font-medium">Кіберняні</span>
+                            <i class="fas fa-chevron-right text-gray-300 group-hover:text-blue-500"></i>
+                        </a>
+                        <a href="https://osvita.diia.gov.ua/simulators/personal-cyberhygiene-simulator" target="_blank" class="flex justify-between items-center p-3 bg-white border rounded-lg hover:border-blue-500 transition group">
+                            <span class="text-sm font-medium">Симулятор: Персональна кібергігієна</span>
+                            <i class="fas fa-chevron-right text-gray-300 group-hover:text-blue-500"></i>
+                        </a>
+                        <a href="https://osvita.diia.gov.ua/digigram" target="_blank" class="flex justify-between items-center p-3 bg-white border rounded-lg hover:border-blue-500 transition group">
+                            <span class="text-sm font-medium">Тест "Кіберграм"</span>
+                            <i class="fas fa-chevron-right text-gray-300 group-hover:text-blue-500"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Info materials block -->
+                <div class="space-y-4">
+                    <h3 class="text-xl font-bold text-gray-800 flex items-center gap-2">
+                        <i class="fas fa-info-circle text-blue-500"></i> Інформаційні матеріали
+                    </h3>
+                    <div class="grid grid-cols-1 gap-4">
+                        <a href="https://dignityonline.in.ua/" target="_blank" class="p-4 bg-white border rounded-xl hover:shadow-md transition">
+                            <p class="font-bold text-blue-600">Dignity Online</p>
+                            <p class="text-sm text-gray-500">Механізми захисту від інтернет-загроз.</p>
+                        </a>
+                        <a href="https://dovidka.info/nebezpeka-verbuvannya/" target="_blank" class="p-4 bg-white border rounded-xl hover:shadow-md transition">
+                            <p class="font-bold text-blue-600">Dovidka.info</p>
+                            <p class="text-sm text-gray-500">Захист від вербування та зламу пристроїв.</p>
+                        </a>
+                        <a href="https://t.me/bezpekaditeivinterneti" target="_blank" class="p-4 bg-blue-50 border border-blue-100 rounded-xl flex items-center gap-4 group">
+                            <div class="w-10 h-10 bg-blue-500 text-white rounded-full flex items-center justify-center shrink-0">
+                                <i class="fab fa-telegram-plane"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-blue-900 group-hover:underline">Telegram-канал</p>
+                                <p class="text-xs text-blue-700">Безпека дітей в Інтернеті: попередження, освіта, взаємодія.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <p class="text-white font-bold text-xl mb-2">КЗ “КОІППО імені Василя Сухомлинського”</p>
+                <p class="text-sm">Науково-методична рада. Рішення від 11.02.2025р.</p>
+            </div>
+            <div class="flex gap-6">
+                <button onclick="window.print()" class="flex items-center gap-2 hover:text-white transition">
+                    <i class="fas fa-print"></i> Роздрукувати
+                </button>
+                <a href="#" class="hover:text-white transition">Нагору</a>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto border-t border-gray-800 mt-8 pt-8 text-center text-xs">
+            © 2025. Всі права захищені. Методичні рекомендації мають рекомендаційний характер.
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
